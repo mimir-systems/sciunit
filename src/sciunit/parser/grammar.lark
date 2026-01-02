@@ -1,0 +1,32 @@
+// Unit expression grammar for scientific units
+// Supports: g/cm^3, kg m / s^2, kPa*m/K, lb ft^-3
+
+start: expr
+
+// Main expression - division has lowest precedence
+// _DIV has underscore so the token is not passed to transformer
+expr: term (_DIV term)*
+
+// Terms are factors multiplied together
+// Explicit (*) or implicit (space/adjacency) multiplication
+term: factor (_MUL? factor)*
+
+// Factors can have exponents
+factor: base _POWER SIGNED_INT  -> power
+      | base
+
+// Base can be a unit or parenthesized expression
+base: "(" expr ")"             -> paren
+    | UNIT_NAME                -> unit
+
+// Terminals
+UNIT_NAME: /[a-zA-Z\u00B0\u00B5\u03BC\u03A9°µΩ][a-zA-Z0-9_]*/
+SIGNED_INT: /-?[0-9]+/
+
+// Underscore prefix makes these invisible to transformer
+_MUL: "*" | "\u00B7" | "\u22C5"   // *, middle dot, dot operator
+_DIV: "/" | "per"
+_POWER: "^" | "**"
+
+%import common.WS
+%ignore WS

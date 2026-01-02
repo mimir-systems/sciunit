@@ -1,0 +1,253 @@
+# Imperial and US Customary Units
+# These units do NOT support SI prefixes (is_si: false)
+
+units:
+  # Length
+  - name: inch
+    symbol: in
+    dimension: {L: 1}
+    factor: "0.0254"  # 0.0254 m
+    is_si: false
+    aliases: [inches, '"']
+
+  - name: foot
+    symbol: ft
+    dimension: {L: 1}
+    factor: "0.3048"  # 0.3048 m
+    is_si: false
+    aliases: [feet, "'"]
+
+  - name: yard
+    symbol: yd
+    dimension: {L: 1}
+    factor: "0.9144"  # 0.9144 m
+    is_si: false
+    aliases: [yards]
+
+  - name: mile
+    symbol: mi
+    dimension: {L: 1}
+    factor: "1609.344"  # 1609.344 m
+    is_si: false
+    aliases: [miles]
+
+  - name: nautical_mile
+    symbol: nmi
+    dimension: {L: 1}
+    factor: "1852"  # 1852 m (exactly)
+    is_si: false
+    aliases: [nautical_miles]
+
+  # Mass (avoirdupois)
+  - name: pound
+    symbol: lb
+    dimension: {M: 1}
+    factor: "0.45359237"  # 0.45359237 kg
+    is_si: false
+    aliases: [pounds, lbs, pound_mass, lbm]
+
+  - name: ounce
+    symbol: oz
+    dimension: {M: 1}
+    factor: "0.028349523125"  # 0.028349523125 kg
+    is_si: false
+    aliases: [ounces]
+
+  - name: ton
+    symbol: ton
+    dimension: {M: 1}
+    factor: "907.18474"  # 907.18474 kg (short ton)
+    is_si: false
+    aliases: [tons, short_ton, short_tons]
+
+  - name: long_ton
+    symbol: long_ton
+    dimension: {M: 1}
+    factor: "1016.0469088"  # 1016.0469088 kg
+    is_si: false
+    aliases: [long_tons]
+
+  - name: slug
+    symbol: slug
+    dimension: {M: 1}
+    factor: "14.593903"  # 14.593903 kg
+    is_si: false
+    aliases: [slugs]
+
+  - name: grain
+    symbol: gr
+    dimension: {M: 1}
+    factor: "0.00006479891"  # 0.00006479891 kg
+    is_si: false
+    aliases: [grains]
+
+  # Force
+  - name: pound_force
+    symbol: lbf
+    dimension: {L: 1, M: 1, T: -2}
+    factor: "4.4482216152605"  # 4.4482216152605 N
+    is_si: false
+    aliases: [pounds_force]
+
+  - name: kilogram_force
+    symbol: kgf
+    dimension: {L: 1, M: 1, T: -2}
+    factor: "9.80665"  # 9.80665 N
+    is_si: false
+    aliases: [kilopond, kp]
+
+  # Pressure
+  - name: psi
+    symbol: psi
+    dimension: {L: -1, M: 1, T: -2}
+    factor: "6894.757293168"  # 6894.757293168 Pa
+    is_si: false
+    aliases: []
+
+  - name: torr
+    symbol: Torr
+    dimension: {L: -1, M: 1, T: -2}
+    factor: "133.32236842105263"  # 101325/760 Pa
+    is_si: false
+    aliases: [mmHg]
+
+  - name: inch_mercury
+    symbol: inHg
+    dimension: {L: -1, M: 1, T: -2}
+    factor: "3386.389"  # 3386.389 Pa
+    is_si: false
+    aliases: [inches_mercury]
+
+  # Temperature
+  - name: fahrenheit
+    symbol: degF
+    dimension: {Theta: 1}
+    factor: "0.5555555555555556"  # 5/9
+    offset: "255.3722222222222"   # (459.67 * 5/9)
+    is_si: false
+    aliases: [degreeF, "°F"]
+
+  - name: rankine
+    symbol: degR
+    dimension: {Theta: 1}
+    factor: "0.5555555555555556"  # 5/9
+    offset: "0"
+    is_si: false
+    aliases: [degreeR, "°R"]
+
+  # Energy
+  - name: btu
+    symbol: BTU
+    dimension: {L: 2, M: 1, T: -2}
+    factor: "1055.06"  # 1055.06 J (ISO BTU)
+    is_si: false
+    aliases: [Btu, btu_iso]
+
+  - name: therm
+    symbol: thm
+    dimension: {L: 2, M: 1, T: -2}
+    factor: "105506000"  # 105506000 J
+    is_si: false
+    aliases: [therms]
+
+  - name: foot_pound
+    symbol: ft_lb
+    dimension: {L: 2, M: 1, T: -2}
+    factor: "1.3558179483314004"  # 1.3558179483314004 J
+    is_si: false
+    aliases: [foot_pounds, ft_lbf]
+
+  # Power
+  - name: horsepower
+    symbol: hp
+    dimension: {L: 2, M: 1, T: -3}
+    factor: "745.69987158227022"  # 745.69987158227022 W (mechanical)
+    is_si: false
+    aliases: []
+
+  # Volume
+  - name: gallon
+    symbol: gal
+    dimension: {L: 3}
+    factor: "0.003785411784"  # 0.003785411784 m^3 (US gallon)
+    is_si: false
+    aliases: [gallons, us_gallon, us_gallons]
+
+  - name: imperial_gallon
+    symbol: imp_gal
+    dimension: {L: 3}
+    factor: "0.00454609"  # 0.00454609 m^3
+    is_si: false
+    aliases: [imperial_gallons]
+
+  - name: quart
+    symbol: qt
+    dimension: {L: 3}
+    factor: "0.000946352946"  # 0.000946352946 m^3 (US quart)
+    is_si: false
+    aliases: [quarts]
+
+  - name: pint
+    symbol: pt
+    dimension: {L: 3}
+    factor: "0.000473176473"  # 0.000473176473 m^3 (US pint)
+    is_si: false
+    aliases: [pints]
+
+  - name: fluid_ounce
+    symbol: fl_oz
+    dimension: {L: 3}
+    factor: "0.0000295735295625"  # 0.0000295735295625 m^3 (US fl oz)
+    is_si: false
+    aliases: [fluid_ounces]
+
+  - name: cubic_foot
+    symbol: ft^3
+    dimension: {L: 3}
+    factor: "0.028316846592"  # 0.028316846592 m^3
+    is_si: false
+    aliases: [cubic_feet, cu_ft]
+
+  - name: cubic_inch
+    symbol: in^3
+    dimension: {L: 3}
+    factor: "0.000016387064"  # 0.000016387064 m^3
+    is_si: false
+    aliases: [cubic_inches, cu_in]
+
+  # Area
+  - name: acre
+    symbol: ac
+    dimension: {L: 2}
+    factor: "4046.8564224"  # 4046.8564224 m^2
+    is_si: false
+    aliases: [acres]
+
+  - name: square_foot
+    symbol: ft^2
+    dimension: {L: 2}
+    factor: "0.09290304"  # 0.09290304 m^2
+    is_si: false
+    aliases: [square_feet, sq_ft]
+
+  - name: square_inch
+    symbol: in^2
+    dimension: {L: 2}
+    factor: "0.00064516"  # 0.00064516 m^2
+    is_si: false
+    aliases: [square_inches, sq_in]
+
+  # Velocity
+  - name: mph
+    symbol: mph
+    dimension: {L: 1, T: -1}
+    factor: "0.44704"  # 0.44704 m/s
+    is_si: false
+    aliases: [miles_per_hour]
+
+  - name: knot
+    symbol: kn
+    dimension: {L: 1, T: -1}
+    factor: "0.514444444444444"  # 1852/3600 m/s
+    is_si: false
+    aliases: [knots, kt]

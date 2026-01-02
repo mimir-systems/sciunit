@@ -1,0 +1,112 @@
+# SI Base Units
+# The seven fundamental SI units plus some common alternatives
+
+units:
+  # Length
+  - name: meter
+    symbol: m
+    dimension: {L: 1}
+    factor: "1"
+    is_si: true
+    aliases: [metre, meters, metres]
+
+  # Mass
+  # Note: The SI base unit is kg, but we define gram as the base
+  # and kg as a derived unit (gram with kilo prefix) for consistency
+  - name: gram
+    symbol: g
+    dimension: {M: 1}
+    factor: "0.001"  # 1 g = 0.001 kg (SI base)
+    is_si: true
+    aliases: [grams, gramme, grammes]
+
+  # Time
+  - name: second
+    symbol: s
+    dimension: {T: 1}
+    factor: "1"
+    is_si: true
+    aliases: [seconds, sec, secs]
+
+  - name: minute
+    symbol: min
+    dimension: {T: 1}
+    factor: "60"
+    is_si: false
+    aliases: [minutes, mins]
+
+  - name: hour
+    symbol: h
+    dimension: {T: 1}
+    factor: "3600"
+    is_si: false
+    aliases: [hours, hr, hrs]
+
+  - name: day
+    symbol: d
+    dimension: {T: 1}
+    factor: "86400"
+    is_si: false
+    aliases: [days]
+
+  # Electric current
+  - name: ampere
+    symbol: A
+    dimension: {I: 1}
+    factor: "1"
+    is_si: true
+    aliases: [amp, amps, amperes]
+
+  # Thermodynamic temperature
+  - name: kelvin
+    symbol: K
+    dimension: {Theta: 1}
+    factor: "1"
+    is_si: true
+    aliases: [kelvins]
+
+  - name: celsius
+    symbol: degC
+    dimension: {Theta: 1}
+    factor: "1"
+    offset: "273.15"
+    is_si: false
+    aliases: [degreeC, "°C"]
+
+  # Amount of substance
+  - name: mole
+    symbol: mol
+    dimension: {N: 1}
+    factor: "1"
+    is_si: true
+    aliases: [moles]
+
+  # Luminous intensity
+  - name: candela
+    symbol: cd
+    dimension: {J: 1}
+    factor: "1"
+    is_si: true
+    aliases: [candelas]
+
+  # Supplementary units
+  - name: radian
+    symbol: rad
+    dimension: {}  # Dimensionless
+    factor: "1"
+    is_si: true
+    aliases: [radians]
+
+  - name: steradian
+    symbol: sr
+    dimension: {}  # Dimensionless
+    factor: "1"
+    is_si: true
+    aliases: [steradians]
+
+  - name: degree
+    symbol: deg
+    dimension: {}  # Dimensionless
+    factor: "0.017453292519943295"  # pi/180
+    is_si: false
+    aliases: [degrees, "°"]

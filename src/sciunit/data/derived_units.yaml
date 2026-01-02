@@ -1,0 +1,171 @@
+# SI Derived Units
+# Named units that are combinations of base units
+
+derived_units:
+  # Force
+  - name: newton
+    symbol: N
+    definition: kg m / s^2
+    aliases: [newtons]
+
+  # Pressure / Stress
+  - name: pascal
+    symbol: Pa
+    definition: N / m^2
+    aliases: [pascals]
+
+  - name: bar
+    symbol: bar
+    dimension: {L: -1, M: 1, T: -2}
+    factor: "100000"  # 100000 Pa
+    is_si: false
+    aliases: [bars]
+
+  - name: atmosphere
+    symbol: atm
+    dimension: {L: -1, M: 1, T: -2}
+    factor: "101325"  # 101325 Pa
+    is_si: false
+    aliases: [atmospheres]
+
+  # Energy / Work
+  - name: joule
+    symbol: J
+    definition: N m
+    aliases: [joules]
+
+  - name: electronvolt
+    symbol: eV
+    dimension: {L: 2, M: 1, T: -2}
+    factor: "1.602176634e-19"
+    is_si: false
+    aliases: [electronvolts]
+
+  - name: calorie
+    symbol: cal
+    dimension: {L: 2, M: 1, T: -2}
+    factor: "4.184"  # Thermochemical calorie
+    is_si: false
+    aliases: [calories]
+
+  # Power
+  - name: watt
+    symbol: W
+    definition: J / s
+    aliases: [watts]
+
+  # Electric charge
+  - name: coulomb
+    symbol: C
+    definition: A s
+    aliases: [coulombs]
+
+  # Electric potential
+  - name: volt
+    symbol: V
+    definition: W / A
+    aliases: [volts]
+
+  # Capacitance
+  - name: farad
+    symbol: F
+    definition: C / V
+    aliases: [farads]
+
+  # Electric resistance
+  - name: ohm
+    symbol: "\u03A9"  # Greek omega: Ω
+    definition: V / A
+    aliases: [ohms]
+
+  # Magnetic flux
+  - name: weber
+    symbol: Wb
+    definition: V s
+    aliases: [webers]
+
+  # Magnetic flux density
+  - name: tesla
+    symbol: T
+    definition: Wb / m^2
+    aliases: [teslas]
+
+  # Inductance
+  - name: henry
+    symbol: H
+    definition: Wb / A
+    aliases: [henries, henrys]
+
+  # Frequency
+  - name: hertz
+    symbol: Hz
+    definition: s^-1
+    aliases: [herz]
+
+  # Radioactivity
+  - name: becquerel
+    symbol: Bq
+    definition: s^-1
+    aliases: [becquerels]
+
+  # Absorbed dose
+  - name: gray
+    symbol: Gy
+    definition: J / kg
+    aliases: [grays]
+
+  # Dose equivalent
+  - name: sievert
+    symbol: Sv
+    definition: J / kg
+    aliases: [sieverts]
+
+  # Catalytic activity
+  - name: katal
+    symbol: kat
+    definition: mol / s
+    aliases: [katals]
+
+  # Luminous flux
+  - name: lumen
+    symbol: lm
+    definition: cd sr
+    aliases: [lumens]
+
+  # Illuminance
+  - name: lux
+    symbol: lx
+    definition: lm / m^2
+    aliases: []
+
+  # Area
+  - name: hectare
+    symbol: ha
+    dimension: {L: 2}
+    factor: "10000"  # 10000 m^2
+    is_si: false
+    aliases: [hectares]
+
+  # Volume
+  - name: liter
+    symbol: L
+    dimension: {L: 3}
+    factor: "0.001"  # 0.001 m^3 = 1 dm^3
+    is_si: true
+    aliases: [litre, liters, litres, l]
+
+  # Dynamic viscosity
+  - name: poise
+    symbol: P
+    dimension: {L: -1, M: 1, T: -1}
+    factor: "0.1"  # 0.1 Pa*s
+    is_si: false
+    aliases: []
+
+  # Kinematic viscosity
+  - name: stokes
+    symbol: St
+    dimension: {L: 2, T: -1}
+    factor: "0.0001"  # 0.0001 m^2/s = 1 cm^2/s
+    is_si: false
+    aliases: []
